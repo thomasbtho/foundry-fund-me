@@ -16,7 +16,7 @@ This is a minimal project allowing users to fund the contract owner with donatio
 ```
 git clone https://github.com/thomasbtho/foundry-fund-me
 cd foundry-fund-me
-make
+forge build
 ```
 
 ## Usage
